@@ -23,7 +23,7 @@ Penelitian ini memodelkan 64 pertandingan FIFA World Cup 2022 dari **StatsBomb O
 | **GraphSAGE (Baseline)** | 69,35% | 0,7509 | 0,7569 | 0,7583 |
 | **Edge-Conditioned GATv2 (Utama)** | **81,29%** | **0,8471** | **0,8481** | **0,8484** |
 
-## 📂 Struktur Repositori
+## Struktur Repositori
 * `Kode_GNN_Kelompok10_GSD.ipynb` — Notebook utama berisi proses akuisisi data, *data wrangling*, ENA, pemodelan (GATv2 & GraphSAGE), serta evaluasi.
 * `competitions.json` — File metadata daftar kompetisi dari StatsBomb Open Data.
 * `Proposal_Kelompok_10_GSD.pdf` — Dokumen proposal awal proyek.
