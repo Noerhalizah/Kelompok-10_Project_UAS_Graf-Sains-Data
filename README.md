@@ -2,7 +2,7 @@
 
 Repositori ini berisi kode program, proposal, laporan kemajuan, dan laporan final untuk Proyek Ujian Akhir Semester (UAS) mata kuliah **Graf Sains Data**, Program Studi S1 Sains Data, Fakultas Matematika dan Ilmu Pengetahuan Alam, Universitas Negeri Surabaya (Kelas 2024B).
 
-## 👥 Anggota Kelompok 10
+## Anggota Kelompok 10
 * Siti Noerhalizah (24031554073)
 * Stella Dagatha (24031554080)
 * Haidee Salwa Widianto (24031554207)
