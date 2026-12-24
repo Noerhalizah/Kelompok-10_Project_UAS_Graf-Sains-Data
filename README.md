@@ -31,6 +31,7 @@ Penelitian ini memodelkan 64 pertandingan FIFA World Cup 2022 dari **StatsBomb O
 * `Laporan Final_Proyek GSD_Kelompok 10.pdf` — Dokumen laporan akhir proyek.
 
 ## Cara Menjalankan Kode
-1. Buka file `Kode_GNN_Kelompok10_GSD.ipynb` menggunakan Google Colab atau Jupyter Notebook.
-2. Pastikan pustaka berikut sudah terinstal: `statsbombpy`, `torch`, `torch-geometric`, `networkx`, `scikit-learn`, `pandas`, `numpy`, dan `matplotlib`/`seaborn`.
-3. Jalankan seluruh sel secara berurutan (*Run All*).
+1. Buka file `Kode_GNN_Kelompok10_GSD.ipynb` menggunakan **Google Colab** (disarankan, dengan runtime GPU/CPU) atau **Jupyter Notebook**.
+2. Pastikan pustaka yang dibutuhkan sudah terinstal dengan menjalankan perintah berikut pada sel pertama (atau di terminal):
+   ```bash
+   pip install statsbombpy torch torch-geometric networkx scikit-learn pandas numpy matplotlib seaborn
